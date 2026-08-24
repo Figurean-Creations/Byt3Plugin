@@ -37,7 +37,7 @@ modstitch {
         modAuthor = "Byt3"
         modDescription = "Spiritual successor of GoofyPlugin."
         val creds = arrayOf(
-            "Niko Solstice: for making Byt3Plugin",
+            "Niko Solstice: for making SillyPlugin",
             "TheKillerBunny: for making GoofyPlugin",
             "Sam ★: Being so cool fr",
             "Somataru: French translations"
