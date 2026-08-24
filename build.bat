@@ -1,18 +1,18 @@
 @echo off
 setlocal enabledelayedexpansion
 
-if not exist ".\silly_out" mkdir ".\silly_out"
-del /Q ".\silly_out\*"
+if not exist ".\byt3_out" mkdir ".\byt3_out"
+del /Q ".\byt3_out\*"
 
 call gradlew.bat clean
 call gradlew.bat chiseledBuild
 
 for /D %%d in (.\versions\*) do (
     set "ver=%%~nxd"
-    for %%f in ("%%d\build\libs\sillyplugin-*.jar") do (
+    for %%f in ("%%d\build\libs\byt3plugin-*.jar") do (
         set "filename=%%~nf"
-        echo copying silly plugin !ver! to silly_out!
-        copy "%%f" ".\silly_out\!filename!-!ver!.jar"
+        echo copying byt3 plugin !ver! to byt3_out!
+        copy "%%f" ".\byt3_out\!filename!-!ver!.jar"
     )
 )
 

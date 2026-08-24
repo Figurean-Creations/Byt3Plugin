@@ -49,5 +49,5 @@ stonecutter {
     }
 }
 
-rootProject.name = "SillyPlugin"
+rootProject.name = "Byt3Plugin"
 

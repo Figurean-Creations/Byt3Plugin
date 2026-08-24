@@ -5,11 +5,14 @@
     "version": "${mod_version}",
     "description": "${mod_description}",
     "environment": "client",
-    "icon": "assets/sillyplugin/icon.png",
+    "icon": "assets/byt3plugin/icon.png",
     "authors": [
-        "Niko Solstice"
+        "Byt3"
     ],
     "contributors": [
+        {
+            "name": "Niko Solstice: Making Byt3Plugin (jillysluggin)"
+        },
         {
             "name": "TheKillerBunny: Making goofyplugin"
         },
@@ -22,15 +25,15 @@
     ],
     "entrypoints": {
         "main": [
-            "dev.celestial.silly.loaders.fabric.FabricEntrypoint"
+            "com.figurean_creations.byt3.loaders.fabric.FabricEntrypoint"
         ],
         "voicechat": [
-            "dev.celestial.silly.plugin.SillyVoicechatPlugin"
+            "com.figurean_creations.byt3.plugin.Byt3VoicechatPlugin"
         ]
     },
     "mixins": [
         {
-            "config": "sillyplugin.mixins.json",
+            "config": "byt3plugin.mixins.json",
             "environment": "*"
         }
     ],

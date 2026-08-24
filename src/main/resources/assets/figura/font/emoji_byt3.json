@@ -1,0 +1,18 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "byt3plugin:font/emojis/byt3.png",
+            "ascent": 8,
+            "chars": [
+                "\uE000"
+            ]
+        },
+        {
+            "type": "space",
+            "advances": {
+                "\uE047": -8
+            }
+        }
+    ]
+}

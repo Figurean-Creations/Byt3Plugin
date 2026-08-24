@@ -30,16 +30,16 @@ modstitch {
     // This metadata is used to fill out the information inside
     // the metadata files found in the templates folder.
     metadata {
-        modId = "sillyplugin"
-        modName = "Figura Silly Plugin"
-        modVersion = property("silly_version") as String?
-        modGroup = "dev.celestial"
-        modAuthor = "Niko Solstice"
+        modId = "byt3plugin"
+        modName = "Figura Byt3 Plugin"
+        modVersion = property("byt3_version") as String?
+        modGroup = "com.figurean_creations"
+        modAuthor = "Byt3"
         modDescription = "Spiritual successor of GoofyPlugin."
         val creds = arrayOf(
+            "Niko Solstice: for making Byt3Plugin",
             "TheKillerBunny: for making GoofyPlugin",
             "Sam ★: Being so cool fr",
-            "cosmic_the_cat: Creating the icon for the plugin",
             "Somataru: French translations"
         )
         modCredits = creds.joinToString("\n");
@@ -52,7 +52,7 @@ modstitch {
         replacementProperties.populate {
             // You can put any other replacement properties/metadata here that
             // modstitch doesn't initially support. Some examples below.
-            put("mod_issue_tracker", "https://github.com/figura-solstice/sillyplugin")
+            put("mod_issue_tracker", "https://github.com/Figurean-Creations/Byt3Plugin")
             put("pack_format", when (property("deps.minecraft")) {
                 "1.20.1" -> 15
                 "1.21.1" -> 34
@@ -69,13 +69,13 @@ modstitch {
         fabricLoaderVersion = "0.16.10"
         // Configure loom like normal in this block.
         configureLoom {
-            val aw = project.file("src/main/resources/sillyplugin.accesswidener")
+            val aw = project.file("src/main/resources/byt3plugin.accesswidener")
             if (aw.exists())
                 accessWidenerPath = aw
 
             mixin {
                 useLegacyMixinAp.set(true)
-                defaultRefmapName.set("sillyplugin-refmap.json")
+                defaultRefmapName.set("byt3plugin-refmap.json")
             }
         }
     }
@@ -110,7 +110,7 @@ modstitch {
         // true, it will automatically be generated.
         addMixinsToModManifest = true
 
-//        configs.register("sillyplugin")
+//        configs.register("byt3plugin")
 
         // Most of the time you wont ever need loader specific mixins.
         // If you do, simply make the mixin file and add it like so for the respective loader:

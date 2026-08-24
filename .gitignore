@@ -1,7 +1,7 @@
 # User-specific stuff
 .idea/
 
-silly_out/
+byt3_out/
 /publish/mr_key.txt
 **/__pycache__
 

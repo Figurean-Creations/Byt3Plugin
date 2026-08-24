@@ -15,7 +15,7 @@ def prompt_yes_no(text: str, default: bool):
     res = input(msg)
     return default if res == "" else (res.lower() == "y")
 
-OUTPUT_FOLDER = Path("../silly_out")
+OUTPUT_FOLDER = Path("../byt3_out")
 STAGING = prompt_yes_no("Staging?", True)
 keyfile = Path("./mr_key.txt")
 key = None
@@ -52,7 +52,7 @@ async def main():
                         print("UPLOADING:", name, version, mc_version, loader)
                         try:
                             if not dry: await mr.create_version(SLUG, mc_version, file.name, content, version, dependencies=[],
-                                                    loaders=[loader], name = f"Figura SillyPlugin {version}")
+                                                    loaders=[loader], name = f"Figura Byt3Plugin {version}")
                             print("Successful!")
                         except Exception as e:
                             print("Unsuccessful: " + str(e))

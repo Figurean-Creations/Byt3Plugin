@@ -1,14 +1,14 @@
 #!/bin/bash
-mkdir -p ./silly_out
-rm ./silly_out/*
+mkdir -p ./byt3_out
+rm ./byt3_out/*
 ./gradlew clean
 ./gradlew chiseledBuild
 
 for dir in ./versions/*/; do
   ver=$(basename "$dir")
-  path=$(ls ./versions/"$ver"/build/libs/sillyplugin-*.jar)
+  path=$(ls ./versions/"$ver"/build/libs/byt3plugin-*.jar)
   filename=$(basename "$path")
   filename=${filename%.jar}
-  echo "copying silly plugin $ver to silly_out!"
-  cp "$path" "./silly_out/$filename-$ver.jar"
+  echo "copying byt3 plugin $ver to byt3_out!"
+  cp "$path" "./byt3_out/$filename-$ver.jar"
 done
