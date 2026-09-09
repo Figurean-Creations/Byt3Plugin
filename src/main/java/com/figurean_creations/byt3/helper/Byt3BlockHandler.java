@@ -9,6 +9,7 @@ import org.figuramc.figura.permissions.Permissions;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Objects;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -42,9 +43,10 @@ public class Byt3BlockHandler {
     public static void removeOf(UUID owner, ClientLevel lvl) {
         for (var key : BLOCKS.keySet()) {
             var entry = BLOCKS.get(key);
-            if (entry.owner == owner) {
+            if (Objects.equals(entry.owner, owner)) {
                 BLOCKS.remove(key);
                 setBlock(REAL_BLOCKS.get(key), lvl);
+                REAL_BLOCKS.remove(key);
             }
         }
     }
